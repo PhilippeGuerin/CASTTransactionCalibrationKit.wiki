@@ -57,8 +57,6 @@ This Kit represent an intermediate stage of CAST methodology or technology, not 
 
 ## Transaction Configuration Kit Support versions
 Some configuration are available in this extension for:
-* CAST AIP 7.3.x
-* CAST AIP 8.0.x
 * CAST AIP 8.1.x
 * CAST AIP 8.2.0 Beta
 
@@ -71,10 +69,10 @@ This extension provides the following support:
 ## CAST AIP compatibility
 
 ### This extension is compatible with:
-CAST AIP >7.3.x to CAST AIP 8.2
+CAST AIP >8.1.x to CAST AIP 8.2
 
 ### Supported DBMS servers
-All DBMS available for CAST AIP 
+Only on CSS 
 
 ## Bug Fix List
 * None so far
