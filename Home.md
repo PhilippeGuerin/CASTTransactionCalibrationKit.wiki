@@ -1,4 +1,4 @@
-# Transaction Calibration Kit, v1.7.13
+# Transaction Calibration Kit, v1.8.1
 This kit contains basic set of activities which are recommended for the transaction calibration phase. This kit is a starter kit and it is not self-sufficient. The approach is the definition of several rules of grouping, splitting, exclusion, deletion, ignore or overwrite of identification of type or complexity of transaction. 
 
 ## What is new in this kit? 
@@ -43,10 +43,12 @@ Grouping rules of Data function:
 ### Adjustment of DET value on transaction function:
 * No specific rules out of the box but the placeholder is ready for your own rules.
 
+### Adjustment of TYPE on transaction function:
+* force transaction with a specific pattern (output, search…)  as output. 
+* force transaction with a specific pattern (input, update…)  as input. 
+
 ### Adjustment of FTR value on transaction function:
 * No specific rules out of the box but the placeholder is ready for your own rules. 
-* For now we are using this placeholder to force transaction with a specific pattern (output, search…)  as output. 
-* For now we are using this placeholder to force transaction with a specific pattern (input, update…)  as input. 
 
 ### Final set of rules:
 * Force FP value as 4 for all SAP transaction and WebDynpro Window without any FTR and DET.
@@ -58,7 +60,7 @@ This Kit represent an intermediate stage of CAST methodology or technology, not 
 ## Transaction Configuration Kit Support versions
 Some configuration are available in this extension for:
 * CAST AIP 8.1.x
-* CAST AIP 8.2.0 Beta
+* CAST AIP 8.2.x
 
 ## Function Point, Quality and Sizing support
 
