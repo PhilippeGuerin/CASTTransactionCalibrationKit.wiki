@@ -1,11 +1,9 @@
-# Transaction Calibration Kit, v1.8.1
+# Transaction Calibration Kit, v1.8.3
 This kit contains basic set of activities which are recommended for the transaction calibration phase. This kit is a starter kit and it is not self-sufficient. The approach is the definition of several rules of grouping, splitting, exclusion, deletion, ignore or overwrite of identification of type or complexity of transaction. 
 
 ## What is new in this kit? 
 
-* Filter out grouping rules on methods (.Net, C#, C++, Java) since those are workaround and not expected as entry.
-* Add filters for RPG DB400Table
-* Add filters for DDL Database Table created by the SQLScript extension
+* Add new proc tcc_fp_usr_tf_adj_type_rule
 
 ## What this extension contains?
 
