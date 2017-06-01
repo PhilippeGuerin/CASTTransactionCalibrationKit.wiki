@@ -1,9 +1,25 @@
-# Transaction Calibration Kit, v1.8.3
+# Transaction Calibration Kit, v1.9.0
 This kit contains basic set of activities which are recommended for the transaction calibration phase. This kit is a starter kit and it is not self-sufficient. The approach is the definition of several rules of grouping, splitting, exclusion, deletion, ignore or overwrite of identification of type or complexity of transaction. 
 
 ## What is new in this kit? 
 
-* Add new proc tcc_fp_usr_tf_adj_type_rule
+* Standard Procedure from the Calibration Kit are calling custom procedures starting the version 1.9.0 of the calibration kit. 
+* Custom procedures are by default empty. It will be the responsibility of the consultant in charge of the application to apply the custom which can be specific to the client or specific to the application. 
+* Custom procedures are install during the installation of the calibration kit. Also those procedures are dropped during the deletion of the extension via server manager, but those procedures are not touched during an upgrade or a refresh. 
+
+The below custom store procedures are the following:
+* custom_tcc_fp_usr_df_delete_rule
+* custom_tcc_fp_usr_df_adj_detret_rule
+* custom_tcc_fp_usr_df_ignore_rule
+* custom_tcc_fp_usr_df_group_rule
+* custom_tcc_fp_usr_df_adj_type_rule
+* custom_tcc_fp_usr_tf_delete_rule
+* custom_tcc_fp_usr_tf_ignore_rule
+* custom_tcc_fp_usr_tf_group_rule
+* custom_tcc_fp_usr_tf_adj_det_rule
+* custom_tcc_fp_usr_tf_adj_type_rule
+* custom_tcc_fp_usr_tf_adj_ftr_rule
+* custom_tcc_fp_usr_final_rule
 
 ## What this extension contains?
 
@@ -69,7 +85,7 @@ This extension provides the following support:
 ## CAST AIP compatibility
 
 ### This extension is compatible with:
-CAST AIP >8.1.x to CAST AIP 8.2
+CAST AIP >8.1.x to CAST AIP 8.2.x
 
 ### Supported DBMS servers
 Only on CSS 
