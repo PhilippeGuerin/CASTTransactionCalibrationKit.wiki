@@ -1,8 +1,9 @@
-# Transaction Calibration Kit, v1.9.0
+# Transaction Calibration Kit, v1.9.1
 This kit contains basic set of activities which are recommended for the transaction calibration phase. This kit is a starter kit and it is not self-sufficient. The approach is the definition of several rules of grouping, splitting, exclusion, deletion, ignore or overwrite of identification of type or complexity of transaction. 
 
 ## What is new in this kit? 
 
+* Add installation scripts enhancement in case of the extension is already installed and required creation of custom procedures
 * Standard Procedure from the Calibration Kit are calling custom procedures starting the version 1.9.0 of the calibration kit. 
 * Custom procedures are by default empty. It will be the responsibility of the consultant in charge of the application to apply the custom which can be specific to the client or specific to the application. 
 * Custom procedures are install during the installation of the calibration kit. Also those procedures are dropped during the deletion of the extension via server manager, but those procedures are not touched during an upgrade or a refresh. 
