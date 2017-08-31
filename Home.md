@@ -1,8 +1,8 @@
-# Transaction Calibration Kit, v1.9.6
+# Transaction Calibration Kit, v1.9.8
 This kit contains basic set of activities which are recommended for the transaction calibration phase. This kit is a starter kit and it is not self-sufficient. The approach is the definition of several rules of grouping, splitting, exclusion, deletion, ignore or overwrite of identification of type or complexity of transaction. 
 
 ## What is new in this kit? 
-Force the rerun of ignore and delete before apply grouping rules. (SCRAIP-27718)
+Force the rerun of ignore and delete before apply grouping rules. (SCRAIP-27718) - Update of the grouping procedure in order to filter out any ignore or deleted object as potential grouping element.
 
 ## Latest Major update since 1.9.1
 * Add installation scripts enhancement in case of the extension is already installed and required creation of custom procedures
